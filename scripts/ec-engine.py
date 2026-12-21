@@ -19,6 +19,8 @@ changed in the running app before then writes its old copy back).
 
 usage: scripts/ec-engine.py <binary to query> <installed path> [net path]
 """
+from __future__ import annotations  # (Python 3.9, as macOS ships it, cannot read `int | None`)
+
 import json
 import os
 import pathlib
